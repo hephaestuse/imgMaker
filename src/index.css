@@ -1,0 +1,193 @@
+@import "tailwindcss";
+/* =========================
+   Font: Modam
+   ========================= */
+@font-face {
+  font-family: "Modam";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/fonts/modam/MODAM-LIGHT.TTF") format("truetype");
+}
+
+@font-face {
+  font-family: "Modam";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/modam/MODAM-REGULAR.TTF") format("truetype");
+}
+
+@font-face {
+  font-family: "Modam";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/modam/MODAM-MEDIUM.TTF") format("truetype");
+}
+
+@font-face {
+  font-family: "Modam";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/modam/MODAM-SEMIBOLD.TTF") format("truetype");
+}
+
+@font-face {
+  font-family: "Modam";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/modam/MODAM-BOLD.TTF") format("truetype");
+}
+
+@font-face {
+  font-family: "Modam";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/fonts/modam/MODAM-EXTRABOLD.TTF") format("truetype");
+}
+
+@font-face {
+  font-family: "Modam";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/fonts/modam/MODAM-BLACK.TTF") format("truetype");
+}
+
+/* =========================
+   Font: ModamFanum
+   ========================= */
+@font-face {
+  font-family: "ModamFanum";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/fonts/modam/MODAMFANUM-LIGHT.TTF") format("truetype");
+}
+
+@font-face {
+  font-family: "ModamFanum";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/modam/MODAMFANUM-REGULAR.TTF") format("truetype");
+}
+
+@font-face {
+  font-family: "ModamFanum";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/modam/MODAMFANUM-MEDIUM.TTF") format("truetype");
+}
+
+@font-face {
+  font-family: "ModamFanum";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/modam/MODAMFANUM-SEMIBOLD.TTF") format("truetype");
+}
+
+@font-face {
+  font-family: "ModamFanum";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/modam/MODAMFANUM-BOLD.TTF") format("truetype");
+}
+
+@font-face {
+  font-family: "ModamFanum";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/fonts/modam/MODAMFANUM-EXTRABOLD.TTF") format("truetype");
+}
+
+@font-face {
+  font-family: "ModamFanum";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/fonts/modam/MODAMFANUM-BLACK.TTF") format("truetype");
+}
+
+/* =========================
+   Font: Yekan Bakh
+   ========================= */
+@font-face {
+  font-family: "YekanBakh";
+  font-style: normal;
+  font-weight: 100;
+  font-display: swap;
+  src: url("/fonts/YEKANBAKH-THIN.OTF") format("opentype");
+}
+
+@font-face {
+  font-family: "YekanBakh";
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: url("/fonts/YEKANBAKH-LIGHT.OTF") format("opentype");
+}
+
+@font-face {
+  font-family: "YekanBakh";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/fonts/YEKANBAKH-REGULAR.OTF") format("opentype");
+}
+
+@font-face {
+  font-family: "YekanBakh";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/fonts/YEKANBAKH-MEDIUM.OTF") format("opentype");
+}
+
+@font-face {
+  font-family: "YekanBakh";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/fonts/YEKANBAKH-SEMIBOLD.OTF") format("opentype");
+}
+
+@font-face {
+  font-family: "YekanBakh";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/fonts/YEKANBAKH-BOLD.OTF") format("opentype");
+}
+
+@font-face {
+  font-family: "YekanBakh";
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url("/fonts/YEKANBAKH-EXTRABOLD.OTF") format("opentype");
+}
+
+@font-face {
+  font-family: "YekanBakh";
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: url("/fonts/YEKANBAKH-BLACK.OTF") format("opentype");
+}
+/* =========================
+   Tailwind Theme Fonts
+   ========================= */
+@theme {
+  --font-modam: "Modam", sans-serif;
+  --font-modamfanum: "ModamFanum", sans-serif;
+  --font-yekan: "YekanBakh", sans-serif;
+}
